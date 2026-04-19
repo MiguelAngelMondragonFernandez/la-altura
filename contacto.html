@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Altura - Contacto</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .layout-contacto {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 50px;
+            margin-top: 50px;
+        }
+        .info-col {
+            display: flex;
+            flex-direction: column;
+            gap: 30px;
+        }
+        .item-contacto {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+        }
+        .icon-circle {
+            width: 50px;
+            height: 50px;
+            background-color: var(--negro);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2rem;
+            flex-shrink: 0;
+        }
+        .form-contacto {
+            display: grid;
+            gap: 15px;
+        }
+        .form-row-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+        .form-contacto input, .form-contacto textarea {
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-family: var(--fuente-parrafos);
+            width: 100%;
+        }
+        @media (max-width: 800px) {
+            .layout-contacto { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div id="navbar"></div>
+    <main class="contenedor">
+        <h2 class="texto-naranja texto-centro margin-top-l" style="font-size: 3rem;">CONTACTO</h2>
+        
+        <div class="layout-contacto">
+            <div class="info-col">
+                <div class="item-contacto">
+                    <div class="icon-circle">📍</div>
+                    <div>
+                        <strong>Localización:</strong><br>
+                        República de Costa Rica 9, Centro, 62790, Xochitepec, Mor.
+                    </div>
+                </div>
+                <div class="item-contacto">
+                    <div class="icon-circle">⏰</div>
+                    <div>
+                        <strong>Horario:</strong><br>
+                        Mar-Jue: 01:00 PM - 09:00 PM<br>
+                        Vie-Sáb: 01:00 PM - 12:00 AM
+                    </div>
+                </div>
+                <div class="item-contacto">
+                    <div class="icon-circle">✉️</div>
+                    <div>
+                        <strong>E-mail:</strong><br>
+                        lalturagrillbar@gmail.com
+                    </div>
+                </div>
+                <div class="item-contacto">
+                    <div class="icon-circle">📞</div>
+                    <div>
+                        <strong>Contáctanos:</strong><br>
+                        777 254 6087
+                    </div>
+                </div>
+            </div>
+
+            <form class="form-contacto">
+                <div class="form-row-2">
+                    <input type="text" placeholder="Nombre" required>
+                    <input type="email" placeholder="E-mail" required>
+                </div>
+                <input type="text" placeholder="Sugerencia">
+                <textarea placeholder="Mensaje" rows="8" required></textarea>
+                <div style="text-align: right;">
+                    <button type="submit" class="btn-oscuro">ENVIAR MENSAJE</button>
+                </div>
+            </form>
+        </div>
+    </main>
+    <div id="footer"></div>
+    <script src="app.js"></script>
+</body>
+</html>

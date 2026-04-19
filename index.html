@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Altura - Inicio</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .header-logo {
+            display: flex;
+            align-items: center;
+            padding: 20px 0;
+        }
+        .logo-placeholder {
+            width: 80px;
+            height: 80px;
+            background-color: var(--negro);
+            color: var(--blanco);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 0.8rem;
+            border-radius: 50%;
+        }
+    </style>
+</head>
+<body>
+    <div id="navbar"></div>
+    
+    <header class="contenedor header-logo">
+        <img src="imgs/PAG 2/LOGO_LA_ALTURA (FONDO NEGRO).png" alt="La Altura Logo" style="height: 100px;">
+    </header>
+
+    <main class="contenedor">
+        <h1 class="texto-centro" style="font-size: 3.5rem; margin-bottom: 30px;">LA ALTURA GRILL & BAR</h1>
+
+        <div class="slider-container">
+            <div class="slider-nav">
+                <button class="btn-circle prev">❮</button>
+                <button class="btn-circle next">❯</button>
+            </div>
+            <div class="slides">
+                <img src="imgs/PAG 1/1.jpg" alt="Imagen 1" class="slider-img active">
+                <img src="imgs/PAG 1/2.jpg" alt="Imagen 2" class="slider-img">
+                <img src="imgs/PAG 1/3.jpg" alt="Imagen 3" class="slider-img">
+                <img src="imgs/PAG 1/4.jpg" alt="Imagen 4" class="slider-img">
+            </div>
+        </div>
+        
+        <!-- Las secciones de contenido inferiores han sido omitidas para dar protagonismo al carrusel -->
+    </main>
+
+    <div id="footer"></div>
+    <script src="app.js"></script>
+</body>
+</html>

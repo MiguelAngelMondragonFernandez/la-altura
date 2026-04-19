@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Altura - Servicio a Domicilio</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .layout-domicilio {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-top: 50px;
+        }
+        .form-pedido {
+            display: grid;
+            gap: 15px;
+        }
+        .form-row-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+        .form-pedido input, .form-pedido textarea {
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            font-family: var(--fuente-parrafos);
+            width: 100%;
+        }
+        .mapa-cobertura {
+            background-color: var(--gris-suave);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            min-height: 400px;
+            border: 1px solid #ddd;
+        }
+        @media (max-width: 800px) {
+            .layout-domicilio { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div id="navbar"></div>
+    <main class="contenedor">
+        <h2 class="texto-naranja texto-centro margin-top-l" style="font-size: 3rem;">SERVICIO A DOMICILIO</h2>
+        
+        <div class="layout-domicilio">
+            <div>
+                <form class="form-pedido">
+                    <div class="form-row-2">
+                        <input type="text" placeholder="Nombre" required>
+                        <input type="text" placeholder="Contacto (Teléfono)" required>
+                    </div>
+                    <input type="text" placeholder="Ubicación" required>
+                    <textarea placeholder="Pedido" rows="6" required></textarea>
+                    
+                    <div style="text-align: center; margin-top: 10px;">
+                        <button type="submit" class="btn-oscuro">ENVIAR PEDIDO</button>
+                    </div>
+                </form>
+            </div>
+            
+            <div class="mapa-cobertura">
+                <h3 style="color: #999;">[MAPA DE COBERTURA]</h3>
+            </div>
+        </div>
+    </main>
+    <div id="footer"></div>
+    <script src="app.js"></script>
+</body>
+</html>

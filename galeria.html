@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Altura - Galería</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .page-galeria {
+            text-align: center;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+    <div id="navbar"></div>
+    <main class="contenedor page-galeria">
+        <h2 class="texto-naranja" style="font-size: 3rem; margin-bottom: 30px;">GALERÍA</h2>
+        
+        <div class="slider-container" style="background: transparent; height: auto; display: block;">
+            <div class="slider-nav">
+                <button class="btn-circle prev">❮</button>
+                <button class="btn-circle next">❯</button>
+            </div>
+            
+            <div class="carousel-viewport">
+                <div class="coverflow-carousel">
+                    <div class="cover-item" style="background-image: url('imgs/PAG 7/1galeria.avif');"></div>
+                    <div class="cover-item active" style="background-image: url('imgs/PAG 7/2galeria.jpg'); justify-content: center;">
+                        <span style="color: white; font-weight: bold; background: rgba(0,0,0,0.5); padding: 5px 15px; border-radius: 4px; margin-bottom: 20px;">AMBIENTE Y FIESTAS</span>
+                    </div>
+                    <div class="cover-item" style="background-image: url('imgs/PAG 7/3galeria.jpg');"></div>
+                    <div class="cover-item" style="background-image: url('imgs/PAG 7/4galeria.jpg');"></div>
+                    <!-- Imágenes de comida -->
+                    <div class="cover-item" style="background-image: url('imgs/PAG 3/1(hamburguesa conpapasfritas).jpg');"></div>
+                    <div class="cover-item" style="background-image: url('imgs/PAG 3/2(costillasasadas).jpg');"></div>
+                    <div class="cover-item" style="background-image: url('imgs/PAG 3/4(pizzadepeperoni).jpg');"></div>
+                    <!-- Imágenes de juegos -->
+                    <div class="cover-item" style="background-image: url('imgs/PAG 4/billar.jpg');"></div>
+                    <div class="cover-item" style="background-image: url('imgs/PAG 4/futbolito.jpg');"></div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <div id="footer"></div>
+    <script src="app.js"></script>
+</body>
+</html>

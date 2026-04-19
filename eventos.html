@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Altura - Eventos</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .layout-eventos {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            align-items: center;
+            margin-top: 50px;
+        }
+        
+        .texto-principal h2 {
+            font-size: 3rem;
+            margin-bottom: 20px;
+            color: var(--negro);
+        }
+
+        @media (max-width: 800px) {
+            .layout-eventos { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+    <div id="navbar"></div>
+
+    <main class="contenedor">
+        <h2 class="texto-naranja texto-centro margin-top-l" style="font-size: 3rem;">EVENTOS</h2>
+
+        <div class="layout-eventos">
+        <div class="slider-container" style="background: transparent; height: auto; display: block;">
+            <div class="slider-nav" style="padding: 0;">
+                <button class="btn-circle prev">❮</button>
+                <button class="btn-circle next">❯</button>
+            </div>
+
+            <div class="carousel-viewport">
+                <div class="coverflow-carousel">
+                    <!-- Solo 2 tipos de eventos -->
+                    <div class="cover-item active" style="background-image: url('imgs/PAG 5/cumpleaños.jpg'); padding: 20px;">
+                        <div style="background: rgba(0,0,0,0.7); padding: 15px; border-radius: 8px; width: 100%;">
+                            <h3 class="texto-naranja">CUMPLEAÑOS</h3>
+                            <p style="color: white; font-size: 0.85rem; margin: 0;">Festeja con cortesía gratis en el mejor lugar.</p>
+                        </div>
+                    </div>
+                    <div class="cover-item" style="background-image: url('imgs/PAG 5/fiestaprivada.jpg'); padding: 20px;">
+                        <div style="background: rgba(0,0,0,0.7); padding: 15px; border-radius: 8px; width: 100%;">
+                            <h3 class="texto-naranja">FIESTAS PRIVADAS</h3>
+                            <p style="color: white; font-size: 0.85rem; margin: 0;">Organiza tus eventos exclusivos con nosotros.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+            <div class="texto-principal">
+                <h2>ORGANIZA TU EVENTO<br>CON NOSOTROS</h2>
+                <p>Olvídate del estrés y organizaciones, nosotros lo hacemos por ti.</p>
+                <p>Reserva uno de nuestros salones para tus <strong>fiestas privadas</strong> y nosotros nos encargamos del resto, en el mejor lugar: La Altura.</p>
+                <button class="btn-oscuro margin-top-m">RESERVAR AHORA</button>
+            </div>
+        </div>
+    </main>
+
+    <div id="footer"></div>
+    <script src="app.js"></script>
+</body>
+</html>

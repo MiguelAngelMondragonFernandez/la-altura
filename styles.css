@@ -1,0 +1,295 @@
+/* --- VARIABLES Y RESET --- */
+:root {
+    --naranja: #F05A28;
+    --amarillo: #FFB81C;
+    --blanco: #FFFFFF;
+    --negro: #0B0B0B;
+    --gris-suave: #F4F4F4;
+    --fuente-titulos: 'Zuume Rough', Impact, sans-serif;
+    --fuente-parrafos: 'Barlow', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: var(--fuente-parrafos);
+    color: var(--negro);
+    line-height: 1.6;
+    background-color: var(--blanco);
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--fuente-titulos);
+    text-transform: uppercase;
+    margin: 0 0 1rem 0;
+    color: var(--negro);
+}
+
+p {
+    margin: 0 0 1rem 0;
+}
+
+/* --- LAYOUT --- */
+.contenedor {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- COMPONENTES --- */
+
+/* Navbar */
+.navbar-bg {
+    background-color: var(--negro);
+}
+
+.navbar {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 0;
+    flex-wrap: wrap;
+}
+
+.nav-link {
+    color: var(--blanco);
+    text-decoration: none;
+    font-family: var(--fuente-parrafos);
+    font-size: 0.9rem;
+    padding: 10px 15px;
+    transition: background-color 0.3s ease;
+    border-radius: 4px;
+    text-transform: uppercase;
+    font-weight: 500;
+}
+
+.nav-link:hover {
+    background-color: #333; /* Tono más claro en hover */
+    color: var(--amarillo);
+}
+
+/* Footer */
+.footer {
+    background-color: var(--negro);
+    color: var(--blanco);
+    text-align: center;
+    padding: 30px 0;
+    margin-top: 60px;
+}
+
+.footer p {
+    margin: 5px 0;
+    font-size: 0.85rem;
+}
+
+/* Botones */
+.btn-oscuro {
+    background-color: var(--negro);
+    color: var(--blanco);
+    padding: 15px 30px;
+    border: none;
+    cursor: pointer;
+    font-family: var(--fuente-titulos);
+    font-size: 1.2rem;
+    text-transform: uppercase;
+    transition: background-color 0.3s;
+}
+
+.btn-oscuro:hover {
+    background-color: #333;
+}
+
+/* --- ELEMENTOS DE DISEÑO ESPECÍFICOS --- */
+
+/* Slider General */
+.slider-container {
+    width: 100%;
+    height: 400px;
+    background: var(--negro);
+    border-radius: 8px;
+    margin: 20px 0;
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.slider-nav {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+    pointer-events: none;
+    z-index: 10;
+}
+
+.btn-circle {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    border: none;
+    color: rgb(0, 0, 0);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    pointer-events: auto;
+    transition: background 0.3s;
+}
+
+.btn-circle:hover {
+    background: rgba(255, 255, 255, 0.5);
+}
+
+/* Slides Content */
+.slides {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.slider-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    transition: opacity 0.8s ease-in-out;
+}
+
+.slider-img.active {
+    opacity: 1;
+    z-index: 1;
+}
+
+/* Carousel Viewport (Contenedor de recorte) */
+.carousel-viewport {
+    width: 100%;
+    overflow: hidden;
+    position: relative;
+    padding: 20px 0;
+    cursor: grab;
+}
+
+.carousel-viewport:active {
+    cursor: grabbing;
+}
+
+/* Coverflow Style (La tira de imágenes) */
+.coverflow-carousel {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    width: max-content;
+    padding: 0 50%; /* Permite centrar el primer y último item */
+    transition: transform 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+    will-change: transform;
+}
+
+.cover-item {
+    width: 320px;
+    height: 420px;
+    background: #222;
+    border-radius: 15px;
+    flex-shrink: 0;
+    opacity: 0.4;
+    transform: scale(0.8);
+    transition: all 0.6s cubic-bezier(0.23, 1, 0.32, 1);
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;
+}
+
+.cover-item.active {
+    opacity: 1;
+    transform: scale(1.1);
+    z-index: 10;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+}
+
+.cover-item:not(.active) {
+    filter: blur(2px) grayscale(0.3);
+}
+
+@media (max-width: 768px) {
+    .cover-item {
+        width: 260px;
+        height: 350px;
+    }
+}
+
+/* Grid de Columnas (Orden Menú/Promociones) */
+.grid-flow-col {
+    display: grid;
+    grid-auto-flow: column;
+    gap: 30px;
+}
+
+.menu-rows-3 {
+    grid-template-rows: repeat(3, auto);
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.promo-rows-2 {
+    grid-template-rows: repeat(2, auto);
+    grid-template-columns: repeat(3, 1fr);
+}
+
+@media (max-width: 900px) {
+    .grid-flow-col {
+        grid-auto-flow: row;
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: auto;
+    }
+}
+
+@media (max-width: 600px) {
+    .grid-flow-col {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Cards Simétricas */
+.grid-simetrico {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+@media (max-width: 900px) {
+    .grid-simetrico { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 600px) {
+    .grid-simetrico { grid-template-columns: 1fr; }
+}
+
+.img-cuadrada {
+    width: 100%;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+    border-radius: 8px;
+    background-color: #ddd;
+    margin-bottom: 15px;
+}
+
+/* Utilidades */
+.texto-naranja { color: var(--naranja); }
+.texto-centro { text-align: center; }
+.margin-top-l { margin-top: 40px; }
+.margin-top-m { margin-top: 20px; }

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Altura - Nosotros</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .layout-nosotros {
+            display: grid;
+            grid-template-columns: 1fr 1.5fr;
+            gap: 60px;
+            align-items: flex-start;
+            margin-top: 50px;
+        }
+        .logo-box {
+            background-color: var(--gris-suave);
+            aspect-ratio: 1/1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 8px;
+            border: 2px dashed #ccc;
+        }
+        .logo-box h2 {
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+    <div id="navbar"></div>
+    <main class="contenedor">
+        <h2 class="texto-naranja margin-top-l" style="font-size: 3rem;">NOSOTROS</h2>
+        
+        <div class="layout-nosotros">
+            <div>
+                <h3>Misión</h3>
+                <p>Brindar una experiencia gastronómica integral que combine alimentos de calidad, bebidas variadas y entretenimiento, manteniendo siempre el compromiso con la excelencia en el servicio y la calidez en el trato a nuestros clientes.</p>
+                
+                <div class="margin-top-m"></div>
+                
+                <h3>Visión</h3>
+                <p>Ser un restaurante-bar reconocido en la región por su concepto innovador, calidad en el servicio y ambiente único, consolidándonos como la opción preferida para momentos de convivencia familiar y social.</p>
+            </div>
+            
+            <div class="logo-box" style="border: none; background: transparent;">
+                <img src="imgs/PAG 8/local.png" alt="Local La Altura" style="width: 100%; border-radius: 8px;">
+            </div>
+        </div>
+        <div class="texto-centro margin-top-l">
+            <img src="imgs/PAG 2/LOGO_LA_ALTURA (FONDO NEGRO).png" alt="Logo Oficial" style="height: 150px;">
+        </div>
+    </main>
+    <div id="footer"></div>
+    <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Altura - Menú</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .menu-item {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            border-bottom: 1px solid #eee;
+            padding-bottom: 20px;
+        }
+        .foto-menu {
+            width: 150px;
+            height: 150px;
+            background-color: #ddd;
+            border-radius: 4px;
+            object-fit: cover;
+            flex-shrink: 0;
+        }
+    </style>
+</head>
+<body>
+    <div id="navbar"></div>
+    <main class="contenedor">
+        <h2 class="texto-centro margin-top-l" style="color: var(--rojo); font-size: 3rem;">NUESTRO MENÚ</h2>
+        
+        <div class="grid-flow-col menu-rows-3 margin-top-l">
+            <!-- Columna 1 -->
+            <div class="menu-item">
+                <img src="imgs/PAG 3/1(hamburguesa conpapasfritas).jpg" alt="Hamburguesa" class="foto-menu">
+                <div><h3>Hamburguesa con Papas</h3><p>Deliciosa carne a la parrilla acompañada de papas fritas crujientes.</p></div>
+            </div>
+            <div class="menu-item">
+                <img src="imgs/PAG 3/2(costillasasadas).jpg" alt="Costillas" class="foto-menu">
+                <div><h3>Costillas Asadas</h3><p>Costillas premium bañadas en nuestra salsa especial BBQ.</p></div>
+            </div>
+            <div class="menu-item">
+                <img src="imgs/PAG 3/3(emparedadoconsalsaespecial delacasa).jpg" alt="Emparedado" class="foto-menu">
+                <div><h3>Emparedado Especial</h3><p>Baguette con selección de carnes y la salsa secreta de la casa.</p></div>
+            </div>
+            <!-- Columna 2 -->
+            <div class="menu-item">
+                <img src="imgs/PAG 3/4(pizzadepeperoni).jpg" alt="Pizza" class="foto-menu">
+                <div><h3>Pizza de Pepperoni</h3><p>Masa artesanal con abundante pepperoni y queso fundido.</p></div>
+            </div>
+            <div class="menu-item">
+                <img src="imgs/PAG 3/5(pastaconcarne).jpg" alt="Pasta" class="foto-menu">
+                <div><h3>Pasta con Carne</h3><p>Pasta al dente con una rica salsa boloñesa tradicional.</p></div>
+            </div>
+            <div class="menu-item">
+                <img src="imgs/PAG 3/6(burritocampechano).jpg" alt="Burrito" class="foto-menu">
+                <div><h3>Burrito Campechano</h3><p>Gran burrito relleno de la mejor mezcla de carnes y guarnición.</p></div>
+            </div>
+        </div>
+    </main>
+    <div id="footer"></div>
+    <script src="app.js"></script>
+</body>
+</html>
