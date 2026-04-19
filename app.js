@@ -1,4 +1,11 @@
 document.addEventListener('DOMContentLoaded', () => {
+    // Inyectar Favicon
+    const favicon = document.createElement('link');
+    favicon.rel = 'icon';
+    favicon.href = 'imgs/favicon.png';
+    favicon.type = 'image/png';
+    document.head.appendChild(favicon);
+
     // Inyectar Navbar
     const nav = document.getElementById('navbar');
     if (nav) {
